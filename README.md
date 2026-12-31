@@ -38,12 +38,6 @@ I'm a software engineer and freelancer. I build web products from the database u
   </tr>
 </table>
 
-## Open code
-
-- **[NeoStore](https://github.com/amw514/neostore):** a multi-tenant store for digital products, with Stripe checkout and a library for buyers. *Next.js, Payload CMS, MongoDB*
-- **[FastAPI social API](https://github.com/amw514/fastapi_social_app):** a REST API with JWT login, posts and votes, plus database migrations and a Docker setup behind Nginx. *Python, FastAPI, PostgreSQL*
-- **[AskThisWeb](https://github.com/amw514/askthisweb):** put a web page's address after the app's own and chat with that page. *Next.js, Upstash, Llama 3*
-
 ## Technologies I use
 
 **Languages**
