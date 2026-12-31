@@ -4,7 +4,7 @@
 
 I'm a software engineer and freelancer. I build web products from the database up: the data model, the server, the payments and the screens people use. Most of my work is in Next.js, TypeScript and Postgres, with AI built in where it helps.
 
-**[LinkedIn](https://www.linkedin.com/in/ali14/)** &nbsp; **[X](https://twitter.com/DoingCoding)** &nbsp; **[Email](mailto:alimunirbabbas000@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/ali14/)** &nbsp; **[X](https://twitter.com/DoingCoding)** &nbsp; **[Email](mailto:alimunirbabbas@gmail.com)**
 
 ## Featured work
 
@@ -100,4 +100,4 @@ I'm a software engineer and freelancer. I build web products from the database u
 
 ## Work with me
 
-Have a product to build, or one that needs to get finished? [Send me an email](mailto:alimunirbabbas000@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ali14/).
+Have a product to build, or one that needs to get finished? [Send me an email](mailto:alimunirbabbas@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ali14/).
