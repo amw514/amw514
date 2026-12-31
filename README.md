@@ -1,136 +1,109 @@
-<!-- This is a centered header with a greeting and the author's name -->
-<h1 align="center">Hey 👋 What's up? I am Ali 🫶</h1>
+# Hi, I'm Ali Munir
 
-<!-- This is a separator -->
+**Full-stack engineer building SaaS and AI products**
 
-###
+I'm a software engineer and freelancer. I build web products from the database up: the data model, the server, the payments and the screens people use. Most of my work is in Next.js, TypeScript and Postgres, with AI built in where it helps.
 
-<!-- This is a left-aligned header introducing the 'About me' section -->
-<h2 align="left">About me 👇</h2>
+**[LinkedIn](https://www.linkedin.com/in/ali14/)** &nbsp; **[X](https://twitter.com/DoingCoding)** &nbsp; **[Email](mailto:alimunirbabbas000@gmail.com)**
 
-<!-- This is a paragraph detailing the author's current learning topics, goals, and current work -->
-<p align="left">📚<strong>Currently Learning: </strong>AI, ML, and DSA, with a focus on diverse technologies including the Java tech stack, Rust, and Go.<br><strong>🎯 Goals:</strong> To bring meaningful change and value to people’s lives through impactful software solutions.<br>🎲<strong> Currently working with:</strong> Next.js apps powered by AI and OpenAPI, llama 3.1, and various cutting-edge technologies for testing and optimization.</p>
+## Featured work
 
-###
+<table>
+  <tr>
+    <td width="46%" valign="top"><a href="https://orderia.co"><img src="assets/orderia.jpg" width="100%" alt="Orderia home page: Every shoot, from booked to paid"></a></td>
+    <td valign="top">
+      <h3><a href="https://orderia.co">Orderia</a></h3>
+      <p><strong>Lead engineer.</strong> White-label software that takes a real estate media agency from booking to payment, under its own brand.</p>
+      <p>Contractors never receive client names or prices, and the database enforces that. The photographer's day view keeps working without a signal.</p>
+      <p><em>Next.js, Supabase, Stripe, Playwright</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="top"><a href="https://allorca.com"><img src="assets/allorca.jpg" width="100%" alt="Allorca home page: The social learning platform for finance and investing"></a></td>
+    <td valign="top">
+      <h3><a href="https://allorca.com">Allorca</a></h3>
+      <p><strong>Lead engineer.</strong> A social platform where friends learn one finance concept a day.</p>
+      <p>Short lessons, spaced-repetition review and Aura, an AI coach that explains concepts and never tells you what to buy.</p>
+      <p><em>Next.js, Supabase, LLMs, FSRS, Stripe</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="top"><a href="https://vicaso.com"><img src="assets/vicaso.jpg" width="100%" alt="Vicaso home page: Real estate marketing, ready in 90 minutes"></a></td>
+    <td valign="top">
+      <h3><a href="https://vicaso.com">Vicaso</a></h3>
+      <p><strong>Lead engineer.</strong> Real estate media, from ordering a shoot to a finished property website.</p>
+      <p>One app serves clients, photographers, editors and admins, with AI-assisted photo editing, photographer payouts and custom domains.</p>
+      <p><em>Next.js, Supabase, Stripe Connect, Gemini</em></p>
+    </td>
+  </tr>
+</table>
 
-<!-- This is a left-aligned header introducing the 'Contact Me' section -->
-<h2 align="left">Contact Me 🤙</h2>
+## Open code
 
-###
+- **[NeoStore](https://github.com/amw514/neostore):** a multi-tenant store for digital products, with Stripe checkout and a library for buyers. *Next.js, Payload CMS, MongoDB*
+- **[FastAPI social API](https://github.com/amw514/fastapi_social_app):** a REST API with JWT login, posts and votes, plus database migrations and a Docker setup behind Nginx. *Python, FastAPI, PostgreSQL*
+- **[AskThisWeb](https://github.com/amw514/askthisweb):** put a web page's address after the app's own and chat with that page. *Next.js, Upstash, Llama 3*
 
-<!-- This is a centered div containing links to the author's LinkedIn, Twitter, and Gmail -->
-<div align="center">
-  <a href="https://www.linkedin.com/in/ali14/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="http://twitter.com/DoingCoding" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
+## Technologies I use
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alimunirabbas000@gmail.com)
+**Languages**
 
-</div>
+<p>
+  <img src="assets/tech/typescript.svg" height="32" alt="TypeScript">
+  <img src="assets/tech/javascript.svg" height="32" alt="JavaScript">
+  <img src="assets/tech/python.svg" height="32" alt="Python">
+  <img src="assets/tech/sql.svg" height="32" alt="SQL">
+</p>
 
-###
+**Frontend**
 
-<h2 align="left">Projects 🧑‍💻</h2>
+<p>
+  <img src="assets/tech/react.svg" height="32" alt="React">
+  <img src="assets/tech/next-js.svg" height="32" alt="Next.js">
+  <img src="assets/tech/tailwind-css.svg" height="32" alt="Tailwind CSS">
+  <img src="assets/tech/shadcn-ui.svg" height="32" alt="shadcn/ui">
+  <img src="assets/tech/radix-ui.svg" height="32" alt="Radix UI">
+  <img src="assets/tech/motion.svg" height="32" alt="Motion">
+  <img src="assets/tech/tanstack-query.svg" height="32" alt="TanStack Query">
+  <img src="assets/tech/zustand.svg" height="32" alt="Zustand">
+</p>
 
-| 🖼 Screenshot                                                                       | 📜 Project                                       | 🛠 Technologies                                                                                | 📖 Description                                                                                                                                                                                                                                                                                         |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <img width="150" alt="Screenshot of Clarity Boost" src="assets\clarityboost.png" > | [ClarityBoost](https://clarityboost.vercel.app/) | `TailwindCSS` `Shadcn` `React` `Stripe` `Cloudinary` `Clerk` `MongoDB` `Next.js` `TypeScript` | AI image SaaS platform that excels in image processing capabilities, integrates a secure payment infrastructure, offers advanced image search functionalities, and supports multiple AI features, including image restoration, recoloring, object removal, generative filling, and background removal. |
+**Backend and data**
 
-###
+<p>
+  <img src="assets/tech/node-js.svg" height="32" alt="Node.js">
+  <img src="assets/tech/supabase.svg" height="32" alt="Supabase">
+  <img src="assets/tech/postgresql.svg" height="32" alt="PostgreSQL">
+  <img src="assets/tech/convex.svg" height="32" alt="Convex">
+  <img src="assets/tech/mongodb.svg" height="32" alt="MongoDB">
+  <img src="assets/tech/redis.svg" height="32" alt="Redis">
+  <img src="assets/tech/payload-cms.svg" height="32" alt="Payload CMS">
+  <img src="assets/tech/fastapi.svg" height="32" alt="FastAPI">
+  <img src="assets/tech/zod.svg" height="32" alt="Zod">
+  <img src="assets/tech/stripe.svg" height="32" alt="Stripe">
+</p>
 
-<h2 align="left">Tech Stack 💻</h2>
-<h3>Programming Languages</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=for-the-badge" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black&style=for-the-badge" height="40" alt="c logo"  />
-</div>
+**AI**
 
-###
+<p>
+  <img src="assets/tech/claude.svg" height="32" alt="Claude">
+  <img src="assets/tech/openai.svg" height="32" alt="OpenAI">
+  <img src="assets/tech/gemini.svg" height="32" alt="Gemini">
+  <img src="assets/tech/vercel-ai-sdk.svg" height="32" alt="Vercel AI SDK">
+</p>
 
-<h3>Frameworks & Libraries</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=white&style=for-the-badge" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&logoColor=white&style=for-the-badge" height="40" alt="socketio logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white&style=for-the-badge" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white&style=for-the-badge" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" height="40" alt="html5 logo"  />
-  <img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white&style=for-the-badge" height="40" alt="electron logo"  />
-</div>
+**Testing and deployment**
 
-###
+<p>
+  <img src="assets/tech/vitest.svg" height="32" alt="Vitest">
+  <img src="assets/tech/playwright.svg" height="32" alt="Playwright">
+  <img src="assets/tech/github-actions.svg" height="32" alt="GitHub Actions">
+  <img src="assets/tech/docker.svg" height="32" alt="Docker">
+  <img src="assets/tech/nginx.svg" height="32" alt="Nginx">
+  <img src="assets/tech/vercel.svg" height="32" alt="Vercel">
+  <img src="assets/tech/git.svg" height="32" alt="Git">
+</p>
 
-<h3>Databases and Cloud</h3>
-<div align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=for-the-badge" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=black&style=for-the-badge" height="40" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Amazon AWS-232F3E?logo=amazonaws&logoColor=white&style=for-the-badge" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=for-the-badge" height="40" alt="redis logo"  />
-</div>
+## Work with me
 
-###
-
-<h3>Other</h3>
-
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-
-###
-
-<!-- This is a collapsible section header for 'Check Stats' -->
-<h2><details>
-  <summary>Check Stats 📈</summary>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amw514&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="178" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=amw514&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false&order=2" height="178" alt="languages graph"  />
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=amw514&theme=monokai&border_radius=4.7" alt="GitHub Streak" /></a>  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amw514&radius=16&theme=dracula&area=true&order=5" height="300" alt="activity-graph graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=amw514&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/amw514/count.svg?"  />
-</div>
-
-</details></h2>
+Have a product to build, or one that needs to get finished? [Send me an email](mailto:alimunirbabbas000@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ali14/).
